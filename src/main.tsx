@@ -6,7 +6,7 @@ import './styles/index.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <BrowserRouter basename="/deep-nova-tech"> {/* IMPORTANT: Match repo name */}
+    <BrowserRouter basename="/DeepNova">
       <App />
     </BrowserRouter>
   </React.StrictMode>
