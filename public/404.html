@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+    <script>
+      var REPO_NAME = 'deep-nova-tech'; // IMPORTANT: Match your GitHub repo name
+      var l = window.location;
+      var base = '/' + (REPO_NAME ? REPO_NAME + '/' : '');
+      var rest = l.pathname.indexOf(base) === 0 ? l.pathname.slice(base.length) : '';
+      l.replace(l.origin + base + '?/' + rest.replace(/&/g, '~and~') + (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') + l.hash);
+    </script>
+  </head>
+  <body></body>
+</html>
